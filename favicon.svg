@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#176397"/><text x="32" y="41" font-family="Arial,sans-serif" font-size="25" text-anchor="middle" fill="white">GM</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#253b50"/>
+  <g stroke="#c6e5f9" stroke-width="2.4" fill="none">
+    <path d="M17 43L30 15L47 28L38 49L17 43L47 28M30 15L38 49"/>
+  </g>
+  <g fill="#eaf5ff">
+    <circle cx="17" cy="43" r="4.3"/>
+    <circle cx="30" cy="15" r="4.3"/>
+    <circle cx="47" cy="28" r="4.3"/>
+    <circle cx="38" cy="49" r="4.3"/>
+  </g>
+</svg>

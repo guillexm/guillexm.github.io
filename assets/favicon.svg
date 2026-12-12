@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#176397"/>
-  <g fill="#eaf4fb" stroke="#eaf4fb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M29 15c-5-5-12-1-12 5-6 1-9 7-6 12-4 5-1 12 5 13 1 7 9 10 13 5V15Z"/>
-    <path d="M35 15c5-5 12-1 12 5 6 1 9 7 6 12 4 5 1 12-5 13-1 7-9 10-13 5V15Z"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#253b50"/>
+  <g stroke="#c6e5f9" stroke-width="2.4" fill="none">
+    <path d="M17 43L30 15L47 28L38 49L17 43L47 28M30 15L38 49"/>
   </g>
-  <g fill="none" stroke="#176397" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M29 24h-8v6m8 10h-8l-3 5M35 26h8v-6m-8 17h8l4 5"/>
+  <g fill="#eaf5ff">
+    <circle cx="17" cy="43" r="4.3"/>
+    <circle cx="30" cy="15" r="4.3"/>
+    <circle cx="47" cy="28" r="4.3"/>
+    <circle cx="38" cy="49" r="4.3"/>
   </g>
-  <g fill="#176397"><circle cx="21" cy="31" r="2.4"/><circle cx="18" cy="45" r="2.4"/><circle cx="43" cy="20" r="2.4"/><circle cx="47" cy="42" r="2.4"/></g>
 </svg>
