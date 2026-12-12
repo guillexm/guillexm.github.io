@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#176397"/><text x="32" y="41" font-family="Arial,sans-serif" font-size="25" text-anchor="middle" fill="white">GM</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#176397"/>
+  <g fill="#eaf4fb" stroke="#eaf4fb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 15c-5-5-12-1-12 5-6 1-9 7-6 12-4 5-1 12 5 13 1 7 9 10 13 5V15Z"/>
+    <path d="M35 15c5-5 12-1 12 5 6 1 9 7 6 12 4 5 1 12-5 13-1 7-9 10-13 5V15Z"/>
+  </g>
+  <g fill="none" stroke="#176397" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 24h-8v6m8 10h-8l-3 5M35 26h8v-6m-8 17h8l4 5"/>
+  </g>
+  <g fill="#176397"><circle cx="21" cy="31" r="2.4"/><circle cx="18" cy="45" r="2.4"/><circle cx="43" cy="20" r="2.4"/><circle cx="47" cy="42" r="2.4"/></g>
+</svg>
