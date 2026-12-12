@@ -88,3 +88,12 @@ h3 { font-size: 1rem; font-weight: 650; line-height: 1.48; }
   .contact { line-height: 1.85; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Compact document links and native, keyboard-accessible abstract disclosures. */
+.work-actions { position: relative; margin-top: .32rem; font-size: .88rem; line-height: 1.65; }
+.work-details > summary { display: block; width: fit-content; color: var(--link); cursor: pointer; list-style: none; text-underline-offset: .18em; }
+.work-details > summary::-webkit-details-marker { display: none; }
+.work-details > summary:hover, .work-details[open] > summary { text-decoration: underline; }
+.work-details > summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.work-document { position: absolute; left: 3.8em; top: 0; white-space: nowrap; }
+.work-details p.work-abstract { margin: .6rem 0 .1rem; padding: .08rem 0 .08rem .85rem; border-left: 2px solid var(--line); color: var(--text); font-size: .91rem; line-height: 1.62; }
