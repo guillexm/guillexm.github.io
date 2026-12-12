@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <g stroke="#5f6b7a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M17 43L30 15L47 28L38 49L17 43L47 28M30 15L38 49"/>
+  <g stroke-width="3.2" stroke-linecap="round" fill="none">
+    <line x1="17" y1="43" x2="30" y2="15" stroke="#8194a5"/>
+    <line x1="30" y1="15" x2="47" y2="28" stroke="#b1a08c"/>
+    <line x1="47" y1="28" x2="38" y2="49" stroke="#8aaca1"/>
+    <line x1="38" y1="49" x2="17" y2="43" stroke="#9e9cba"/>
+    <line x1="17" y1="43" x2="47" y2="28" stroke="#7e9cae"/>
+    <line x1="30" y1="15" x2="38" y2="49" stroke="#a39aa9"/>
   </g>
-  <g>
-    <circle cx="17" cy="43" r="5.1" fill="#6f8fb8"/>
-    <circle cx="30" cy="15" r="5.1" fill="#8aa57a"/>
-    <circle cx="47" cy="28" r="5.1" fill="#b7846f"/>
-    <circle cx="38" cy="49" r="5.1" fill="#8d7bb8"/>
-  </g>
+  <circle cx="17" cy="43" r="5.2" fill="#436c95"/>
+  <circle cx="30" cy="15" r="5.2" fill="#c3974d"/>
+  <circle cx="47" cy="28" r="5.2" fill="#468779"/>
+  <circle cx="38" cy="49" r="5.2" fill="#9075a2"/>
 </svg>
